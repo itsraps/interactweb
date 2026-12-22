@@ -7,7 +7,7 @@ import img5 from "../assets/images/img5.jpg";
 export const story = [
   {
     image: img1,
-    text: "Hiiii aynaaa sayangg, Just wanted to tell you somethingggg...",
+    text: "Hiiii auliaa sayangg, Just wanted to tell you somethingggg...",
   },
   {
     image: img2,
@@ -15,7 +15,7 @@ export const story = [
   },
   {
     image: img3,
-    text: "Our first date! You look so cute 🥺",
+    text: "Our first date! I Lovve you 🥺",
   },
   {
     image: img4,

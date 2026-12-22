@@ -147,7 +147,7 @@ const Question = ({ onYes }) => {
         {/* Cute message after No disappears */}
         {noClicks >= 5 && (
           <p className="mt-10 text-lg text-gray-500 italic">
-            Harus jawab iyaa dong ayna sayangg love you… 😌💖
+            Harus jawab iyaa dong auliaa sayangg love you… 😌💖
           </p>
         )}
       </div>
